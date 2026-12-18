@@ -17,7 +17,7 @@ for i in range(len(list)):
 
 print(count)
 
-#18.difference between largest and smmalest number in a list
+#18.difference between largest and smalest number in a list
 list=[20,40,60,80,10,30,50]
 max=0
 for i in range(len(list)):
@@ -80,7 +80,7 @@ for i in range(len(str(num))):
 
 print(count)
 
-#24.sum of digits of anumber
+#24.sum of digits of a number
 num=2345
 sum=0
 for i in range(len(str(num))):
