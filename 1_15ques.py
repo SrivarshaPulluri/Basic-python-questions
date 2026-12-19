@@ -1,5 +1,5 @@
 # 1.print numbers range 1-10
-for i in range(1,11):
+'''for i in range(1,11):
     print(i)
 
 #2.print even numbers range 1-50
@@ -11,7 +11,7 @@ for i in range(1,51):
 for i in range(1,51):
     if i%2!=0:
         print(i)
-
+'''
 #4.sum of numbers range 1-20
 sum=0
 for i in range(1,21):

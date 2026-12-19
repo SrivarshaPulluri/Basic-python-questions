@@ -17,7 +17,11 @@ for i in range(len(list)):
 
 print(count)
 
+<<<<<<< HEAD
 #18.difference between largest and smalest number in a list
+=======
+#18.difference between largest and smmalest number in a list
+>>>>>>> c6e4962837adee4f291f07119eede93bd9de1574
 list=[20,40,60,80,10,30,50]
 max=0
 for i in range(len(list)):
@@ -80,7 +84,11 @@ for i in range(len(str(num))):
 
 print(count)
 
+<<<<<<< HEAD
 #24.sum of digits of a number
+=======
+#24.sum of digits of anumber
+>>>>>>> c6e4962837adee4f291f07119eede93bd9de1574
 num=2345
 sum=0
 for i in range(len(str(num))):
@@ -112,7 +120,10 @@ else:
     print("not a palindrome")
    
 #27.armstrong number
+<<<<<<< HEAD
 
+=======
+>>>>>>> c6e4962837adee4f291f07119eede93bd9de1574
 num=153
 n=num
 sum=0
@@ -129,7 +140,11 @@ else:
 num=5
 for i in range(1,11):
   print(num,"*",i,"=",num*i)
+<<<<<<< HEAD
 
+=======
+  
+>>>>>>> c6e4962837adee4f291f07119eede93bd9de1574
 #29.GCD
 n1=12
 n2=18
@@ -148,4 +163,8 @@ for i in range(len(list)):
        sum=sum+list[i]
        
 print(sum)
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> c6e4962837adee4f291f07119eede93bd9de1574
