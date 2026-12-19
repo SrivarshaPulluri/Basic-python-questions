@@ -1,5 +1,5 @@
 #31.sum of all numbers divisible by 4
-'''num=[14,24,36,72,81,97,96]
+num=[14,24,36,72,81,97,96]
 tot=0
 for i in range(len(num)):
     if(num[i]%4 or num[i]%400):
@@ -142,7 +142,7 @@ for i in range(len(str(n))):
 if tot==prod:
      print("spy number")
 else:
-     print("not a spy number")'''
+     print("not a spy number")
 
 #45.Find the product of the digits of a given number
 n=132
