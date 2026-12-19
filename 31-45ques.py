@@ -96,6 +96,60 @@ for i in range(1,n):
 if(n==tot):
     print("perfect number")
 else:
-    print("not a perfect number")'''
+    print("not a perfect number")
 
 #42.Check whether a given number is a strong number.
+n=145
+new=n
+tot=0
+while n>0:
+    rem=n%10
+    fact=1
+    for i in range(1,rem+1):
+         fact=fact*i
+    tot=tot+fact
+    n=n//10
+
+if new==tot:
+     print("strong number")
+else:
+     print("not a strong number")
+
+#43.Check whether a given number is a neon number.
+n=int(input("enter a number"))
+tot=0
+squ=n*n
+for i in range(len(str(squ))):
+     rem=squ%10
+     tot=tot+rem
+     squ=squ//10
+
+if n==tot:
+     print("neon number")
+else:
+     print("not a neon number")
+
+#44.Check whether a given number is a spy number.
+n=1124
+tot=0
+prod=1
+for i in range(len(str(n))):
+     rem=n%10
+     tot=tot+rem
+     prod=prod*rem
+     n=n//10
+
+if tot==prod:
+     print("spy number")
+else:
+     print("not a spy number")'''
+
+#45.Find the product of the digits of a given number
+n=132
+prod=1
+for i in range(len(str(n))):
+    rem=n%10
+    prod=prod*rem
+    n=n//10
+
+print(prod)
