@@ -1,5 +1,5 @@
 #1.Find the largest number in a list using nested for loops.
-num=[10,60,40,30,80,90,20,70]
+'''num=[10,60,40,30,80,90,20,70]
 max=num[0]
 for i in range(len(num)):
     for j in range(len(num)-1):
@@ -214,4 +214,53 @@ for i in range(len(list)):
         if list[i]<min:
             min=list[i]
 print("difference =",max-min)
-        
+
+#21.Sort a list in ascending order using nested for loops without using sort() or sorted().
+list=[30,10,40,70,90,20,50]  
+for i in range(len(list)):
+    for j in range(len(list)):
+        if list[i]<list[j]:
+            temp=list[i]
+            list[i]=list[j]
+            list[j]=temp
+
+print(list)    
+
+#22.Sort a list in decending order using nested for loops without using sort() or sorted().
+list=[30,10,40,70,90,20,50]  
+for i in range(len(list)):
+    for j in range(len(list)):
+        if list[i]>list[j]:
+            temp=list[i]
+            list[i]=list[j]
+            list[j]=temp
+
+print(list)  
+
+#23.Find all triplets in a list whose sum equals a given number.
+num=[1,2,3,4,5,6,7,8,9,10]
+target=12
+for i in range(len(num)):
+    for j in range(i+1,len(num)):
+        for k in range(j+1,len(num)):
+            if num[i]+num[j]+num[k]==target:
+                print(num[i],num[j],num[k])
+
+#24.Find all triplets in a list whose product equals a given number.
+num=[1,2,3,4,5,6,7,8,9,10]
+target=24
+for i in range(len(num)):
+    for j in range(i+1,len(num)):
+        for k in range(j+1,len(num)):
+            if num[i]*num[j]*num[k]==target:
+                print(num[i],num[j],num[k])'''
+
+#25.Find the element that occurs the maximum number of times in a list.
+num=[10,30,50,10,20,80,10]
+for i in range(len(num)):
+    count=0
+    for j in range(len(num)):
+      if num[i]==num[j]:
+        count=count+1
+    if num.index(num[i])==i :
+       print(num[i],"->",count)

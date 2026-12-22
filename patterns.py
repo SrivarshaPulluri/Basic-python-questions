@@ -1,3 +1,4 @@
+#square
 n=5
 for i in range(n):
     for j in range(n):
@@ -5,7 +6,7 @@ for i in range(n):
 
     print()
 
-
+#hallow square
 n=5
 for i in range(n):
     for j in range(n):
@@ -13,5 +14,55 @@ for i in range(n):
             print("*",end=" ")
         else:
             print(" ",end=" ")
+
+    print()
+
+#right angle triangle
+n=5
+for i in range(n):
+    for j in range(i):
+        print("*",end=" ")
+
+    print()
+
+#equalateral triangle
+n=5
+for r in range(n):
+    for s in range(n-1-r):
+        print(" ",end=" ")
+    
+    for c in range(r*2+1):
+        print("*",end=" ")
+
+    print()
+
+#inverse equalateral triangle
+n=5
+for r in range(n):
+    for s in range(r):
+        print(" ",end=" ")
+
+    for c in range((n*2)-1-(r+r)):
+        print("*",end=" ")
+
+    print()
+
+#diamond
+n=5
+for r in range(n):
+    for s in range(n-1-r):
+        print(" ",end=" ")
+    
+    for c in range(r*2+1):
+        print("*",end=" ")
+
+    print()
+
+for r in range(n):
+    for s in range(r+1):
+        print(" ",end=" ") 
+    
+    for c in range((n*2)-3-(r+r)):
+        print("*",end=" ")
 
     print()
