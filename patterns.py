@@ -1,5 +1,5 @@
 #square
-n=5
+'''n=5
 for i in range(n):
     for j in range(n):
         print("*",end=" ")
@@ -64,5 +64,19 @@ for r in range(n):
     
     for c in range((n*2)-3-(r+r)):
         print("*",end=" ")
+
+    print()
+'''
+#hallow equilateral triangle
+n=5
+for i in range(n):
+    for s in range(n-1-i):
+        print(" ",end=" ")
+
+    for j in range(2*i+1):
+        if i==n-1 or j==0 or j==2*i:
+            print("*",end=" ")
+        else:
+            print(" ",end=" ")
 
     print()
