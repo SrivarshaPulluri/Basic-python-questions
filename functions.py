@@ -137,6 +137,20 @@ def prime(n):
         return "prime number"
     
 print(prime(12))
+ 
+#14.Write a function to print all prime numbers between 1 and N.
+def prime_num(n):
+    for i in range(2,n+1):
+        count=0
+
+        for j in range(1,i+1):
+            if i%j==0:
+                count=count+1
+
+        if count==2:
+            print(i,end=" ")
+
+prime_num(20)
 
 #15.Write a function to find the factorial of a number.
 def factorial(n):
@@ -198,6 +212,17 @@ def Strong(n):
 print(Strong(145))
 
 #19.Write a function to check whether a number is a Perfect number.
+def perfect(n):
+    tot=0
+    for i in range(1,n):
+        if n%i==0:
+            tot=tot+i
+    if n==tot:
+        return "perfect number"
+    else:
+        return "not a perfect number"
+
+print(perfect(6))
 
 
 #20.write a function to find the neon number
@@ -213,5 +238,35 @@ def neon(n):
         return "neon number"
     else:
         return "not a neon number"
+    
+print(neon(9))
 
-print(neon(10))
+#21.Write a function to check whether a number is a Spy number.
+def spy(n):
+    tot=0
+    prod=1
+    for i in range(len(str(n))):
+        rem=n%10
+        tot=tot+rem
+        prod=prod*rem
+        n=n//10
+    if tot==prod:
+        return "spy number"
+    else:
+        return " not a spy number"
+    
+print(spy(1234))
+
+#22.Write a function to find the GCD of two numbers.
+def gcd(a,b):
+    gcd=0
+    if a<b:
+        res=a
+    else:
+        res=b
+    for i in range(1,res+1):
+        if a%i==0 and b%i==0:
+            gcd=i
+    return gcd
+
+print(gcd(12,16))
